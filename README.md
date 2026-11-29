@@ -20,7 +20,7 @@
 <a name="about"></a>
 <h2><img src="assets/section-about.svg" alt="About" width="320" /></h2>
 
-I’m a developer interested in turning practical ideas into working software. My GitHub includes independent projects and internship work across AI applications and robotics simulation. I’m still learning, and I document what each project does and how to run it in its repository.
+I’m a developer interested in turning practical ideas into working software. My GitHub includes personal projects in AI applications and robotics simulation, plus machine-learning projects completed through the CodeAlpha internship. I’m still learning, and I document what each project does and how to run it in its repository.
 
 My current projects include a voice-first task assistant, assignment-evaluation software, and a simulated UGV navigation system.
 
