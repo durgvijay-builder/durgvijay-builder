@@ -10,7 +10,7 @@
 
 Building thoughtful software that turns ambitious ideas into useful tools and intelligent systems.
 
-[Projects](#selected-projects) · [Focus](#areas-of-interest) · [Journey](#experience) · [GitHub](https://github.com/durgvijay-builder)
+[Projects](#selected-projects) · [Experience](#building-experience) · [Get in touch](#get-in-touch)
 
 </div>
 
@@ -35,34 +35,26 @@ My projects range from a voice-first productivity assistant and AI-supported ass
 | **MarkFlow AI** | An assignment-evaluation service that accepts PDF submissions and applies a supplied rubric, with support for question context and answer keys. | [View project](https://github.com/durgvijay-builder/markflow-ai-server) |
 | **Heart Disease Prediction** | An educational machine-learning project using the UCI Cleveland dataset, with a notebook and an interactive screening workbench. | [View project](https://github.com/durgvijay-builder/CodeAlpha_DiseasePrediction) |
 
-## Tools and technologies
+## Building experience
 
-**AI and data** · scikit-learn · Jupyter · Google Gemini · Mistral  
-**Product development** · React · Vite · Tailwind CSS · FastAPI · Express · Prisma · PostgreSQL  
-**Robotics and simulation** · ROS 2 · Gazebo · Nav2 · RTAB-Map · YOLOv8  
-**Workflow** · Git · GitHub · Playwright · Vitest
+<table>
+  <tr>
+    <td><strong>AI product building</strong></td>
+    <td>Building tools for voice-first productivity and AI-supported assignment evaluation, from task capture and human review to rubric-based grading. <a href="https://github.com/durgvijay-builder/rubi-2.0">R.U.B.I. 2.0</a> · <a href="https://github.com/durgvijay-builder/markflow-ai-server">MarkFlow AI</a></td>
+  </tr>
+  <tr>
+    <td><strong>Robotics and autonomy</strong></td>
+    <td>Developing TRISHUL UGV as a simulation-focused navigation project, bringing together visual perception, mapping, autonomous navigation, and a ground-control interface. <a href="https://github.com/durgvijay-builder/Trishul-UGV-Vision-Based-Autonomous-Navigation-System">Explore TRISHUL</a></td>
+  </tr>
+  <tr>
+    <td><strong>Machine learning · CodeAlpha internship</strong></td>
+    <td>Completed documented credit-scoring and heart-disease prediction project work, including data preparation, model evaluation, and interactive workbenches. <a href="https://github.com/durgvijay-builder/CodeAlpha_CreditScoring">Credit scoring</a> · <a href="https://github.com/durgvijay-builder/CodeAlpha_DiseasePrediction">Heart disease prediction</a></td>
+  </tr>
+</table>
 
-These tools are drawn from the repositories above; this list describes project use, not proficiency levels.
+## Get in touch
 
-## Experience
+Open to conversations about projects, collaboration, and engineering. Choose whichever channel works best for you:
 
-**CodeAlpha · Machine Learning Internship**  
-Project work documented in the public repositories includes credit-scoring and heart-disease prediction. The project READMEs describe data preparation, model evaluation, and interactive workbenches.
+[**Email**](mailto:durgvijaychauhan2006@gmail.com) · [**LinkedIn**](https://www.linkedin.com/in/durgvijay-chauhan-882200324) · [**X**](https://x.com/mr_durgvijay) · [**Discord**](https://discord.com/users/1039500600930476042) · [**GitHub**](https://github.com/durgvijay-builder)
 
-## Current direction
-
-Exploring how voice interfaces, human-reviewed AI, computer vision, and robotics can become reliable, usable products. The public work currently spans R.U.B.I. 2.0, MarkFlow AI, and TRISHUL UGV.
-
-## GitHub activity
-
-Follow my work and contributions on [GitHub](https://github.com/durgvijay-builder). GitHub’s native contribution graph appears below this README on my profile.
-
-## Connect
-
-[GitHub · @durgvijay-builder](https://github.com/durgvijay-builder)
-
----
-
-<div align="center">
-  <sub>Made with care, one considered build at a time.</sub>
-</div>
