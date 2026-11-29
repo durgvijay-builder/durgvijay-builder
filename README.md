@@ -15,12 +15,16 @@
   <a href="https://github.com/durgvijay-builder/durgvijay-builder#get-in-touch">GET IN TOUCH</a>
 </p>
 
+---
+
 <a name="about"></a>
 <p><img src="assets/section-about.svg" alt="About" width="320" /></p>
 
 I’m a developer interested in turning practical ideas into working software. My GitHub includes personal projects in AI applications and robotics simulation, plus machine-learning projects completed through the CodeAlpha internship. I’m still learning, and I document what each project does and how to run it in its repository.
 
 My current projects include a voice-first task assistant, assignment-evaluation software, and a simulated UGV navigation system.
+
+---
 
 <a name="selected-projects"></a>
 <p><img src="assets/section-projects.svg" alt="Projects" width="320" /></p>
@@ -32,6 +36,8 @@ My current projects include a voice-first task assistant, assignment-evaluation 
 <p><img src="assets/icons/markflow.svg" width="40" align="left" alt="" /><strong><a href="https://github.com/durgvijay-builder/markflow-ai-server">MarkFlow AI</a></strong><br />A FastAPI service for rubric-based assignment evaluation from PDF submissions, with answer-key context.</p>
 
 <p><img src="assets/icons/heart.svg" width="40" align="left" alt="" /><strong>CodeAlpha internship projects</strong><br /><a href="https://github.com/durgvijay-builder/CodeAlpha_CreditScoring">Credit scoring</a> · <a href="https://github.com/durgvijay-builder/CodeAlpha_DiseasePrediction">Heart disease prediction</a><br />Two public-dataset projects, each with a notebook and FastAPI workbench. The heart-disease model is for learning, not diagnosis.</p>
+
+---
 
 <a name="get-in-touch"></a>
 <p><img src="assets/section-contact.svg" alt="Get in touch" width="420" /></p>
