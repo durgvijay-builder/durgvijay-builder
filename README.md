@@ -29,7 +29,7 @@ My current projects include a voice-first task assistant, assignment-evaluation 
 <a name="selected-projects"></a>
 <p><img src="assets/section-projects.svg" alt="Projects" width="320" /></p>
 
-<p><img src="assets/icons/rubi.svg" width="40" align="left" alt="" /><strong><a href="https://github.com/durgvijay-builder/rubi-2.0">R.U.B.I. 2.0</a></strong><br />A personal task-management project for capturing tasks by voice or text, with a review step for AI-generated suggestions.</p>
+<p><img src="assets/icons/rubi.svg" width="40" align="left" alt="" /><strong><a href="https://github.com/durgvijay-builder/rubi-3.0">R.U.B.I. 3.0</a></strong><br />A voice-first to-do app that turns spoken requests into proposed task changes. Review approval is required before changes are saved.</p>
 
 <p><img src="assets/icons/trishul.svg" width="40" align="left" alt="" /><strong><a href="https://github.com/durgvijay-builder/Trishul-UGV-Vision-Based-Autonomous-Navigation-System">TRISHUL UGV</a></strong><br />A UGV navigation and simulation project. Its repository documents the ROS 2 and Gazebo setup, perception, mapping, and ground-control interface.</p>
 
