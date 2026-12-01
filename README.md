@@ -35,7 +35,7 @@ My current projects include a voice-first task assistant, assignment-evaluation 
 
 <p><img src="assets/icons/markflow.svg" width="40" align="left" alt="" /><strong><a href="https://github.com/durgvijay-builder/markflow-ai-server">MarkFlow AI</a></strong><br />A FastAPI service for rubric-based assignment evaluation from PDF submissions, with answer-key context.</p>
 
-<p><img src="assets/icons/heart.svg" width="40" align="left" alt="" /><strong>CodeAlpha internship projects</strong><br /><a href="https://github.com/durgvijay-builder/CodeAlpha_CreditScoring">Credit scoring</a> · <a href="https://github.com/durgvijay-builder/CodeAlpha_DiseasePrediction">Heart disease prediction</a><br />Two public-dataset projects, each with a notebook and FastAPI workbench. The heart-disease model is for learning, not diagnosis.</p>
+<p><img src="assets/icons/heart.svg" width="40" align="left" alt="" /><strong>CodeAlpha projects</strong><br /><a href="https://github.com/durgvijay-builder/CodeAlpha_CreditScoring">Credit scoring</a> · <a href="https://github.com/durgvijay-builder/CodeAlpha_DiseasePrediction">Heart disease prediction</a><br />Two public-dataset projects, each with a notebook and FastAPI workbench. The heart-disease model is for learning, not diagnosis.</p>
 
 ---
 
